@@ -1,0 +1,29 @@
+﻿<Window x:Class="izdatelstvo.menu"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:izdatelstvo"
+        mc:Ignorable="d"
+        Title="Меню" Height="450" Width="800" Loaded="Window_Loaded">
+    <Grid>
+        <DockPanel VerticalAlignment="Top">
+            <Menu DockPanel.Dock="Top">
+                <MenuItem Header="Файл">
+                    <MenuItem Header="Регистрация"/>
+                    <MenuItem Header="Выход"/>
+                </MenuItem>
+                <MenuItem Header="Справочники">
+                    <MenuItem x:Name="kategir" Header="Категории" Click="kategir_Click"/>
+                    <MenuItem x:Name="avt" Header="Авторы" Click="avt_Click"/>
+                    <MenuItem x:Name="knig" Header="Книги" Click="knig_Click"/>
+                </MenuItem>
+                <MenuItem Header="Отчеты" >
+                    <MenuItem x:Name="otchet" Header="Книги по категориям" Click="otchet_Click"/>
+                </MenuItem>
+                <MenuItem Header="Окна"></MenuItem>
+            </Menu>
+            <DataGrid x:Name="dgMenu" AutoGenerateColumns="True" d:ItemsSource="{d:SampleData ItemCount=5}"/>
+        </DockPanel>
+    </Grid>
+</Window>

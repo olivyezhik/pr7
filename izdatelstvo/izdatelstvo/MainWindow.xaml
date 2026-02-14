@@ -1,0 +1,22 @@
+﻿<Window x:Class="izdatelstvo.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:izdatelstvo"
+        mc:Ignorable="d"
+        Title="Авторизация" Height="400" Width="400">
+    <Grid>
+        <Button Content="Войти" HorizontalAlignment="Left" Margin="115,257,0,0" VerticalAlignment="Top" Height="22" Width="70" Click="vxod_Click"/>
+        <Label Content="Логин" HorizontalAlignment="Left" Margin="55,108,0,0" VerticalAlignment="Top"/>
+        <Label Content="Пароль" HorizontalAlignment="Left" Margin="55,145,0,0" VerticalAlignment="Top"/>
+        <Label Content="Сервер" HorizontalAlignment="Left" Margin="55,0,0,0" VerticalAlignment="Center"/>
+        <Label Content="БД" HorizontalAlignment="Left" Margin="55,215,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.976,-0.238"/>
+        <Label Content="АВТОРИЗАЦИЯ" FontSize="18" HorizontalAlignment="Left" Margin="93,53,0,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="log" HorizontalAlignment="Left" Margin="132,112,0,0" TextWrapping="Wrap" Text="user27_db" VerticalAlignment="Top" Width="146"/>
+        <TextBox x:Name="pas" HorizontalAlignment="Left" Margin="132,149,0,0" TextWrapping="Wrap" Text="user27" VerticalAlignment="Top" Width="146"/>
+        <TextBox x:Name="serv" HorizontalAlignment="Left" Margin="132,0,0,0" TextWrapping="Wrap" Text="stud-mssql.sttec.yar.ru,38325" VerticalAlignment="Center" Width="146"/>
+        <TextBox x:Name="bd" HorizontalAlignment="Left" Margin="132,219,0,0" TextWrapping="Wrap" Text="user27_db" VerticalAlignment="Top" Width="146"/>
+
+    </Grid>
+</Window>

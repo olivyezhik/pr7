@@ -1,0 +1,37 @@
+﻿<Window x:Class="izdatelstvo.knigi"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:izdatelstvo"
+        mc:Ignorable="d"
+        Title="Книги" Height="470" Width="900" Loaded="Window_Loaded">
+    <Grid>
+        <DataGrid x:Name="dgknigi" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="0,0,0,170" SelectionChanged="dgknigi_SelectionChanged"/>
+        <Label Content="Категория" HorizontalAlignment="Left" Margin="10,290,0,0" VerticalAlignment="Top"/>
+        <Label Content="Название" HorizontalAlignment="Left" Margin="110,290,0,0" VerticalAlignment="Top"/>
+        <Label Content="Кол-во страниц" HorizontalAlignment="Left" Margin="201,290,0,0" VerticalAlignment="Top"/>
+        <Label Content="Аннотация" HorizontalAlignment="Left" Margin="311,290,0,0" VerticalAlignment="Top"/>
+        <Label Content="Тираж" HorizontalAlignment="Left" Margin="406,290,0,0" VerticalAlignment="Top"/>
+        <Label Content="Цена экземпляра" HorizontalAlignment="Left" Margin="475,290,0,0" VerticalAlignment="Top"/>
+        <Label Content="Авторский знак" HorizontalAlignment="Left" Margin="594,290,0,0" VerticalAlignment="Top"/>
+        <Button Content="Добавить" HorizontalAlignment="Left" Margin="10,355,0,0" VerticalAlignment="Top" Width="71" Click="add_Click"/>
+        <Button Content="Изменить" HorizontalAlignment="Left" Margin="10,380,0,0" VerticalAlignment="Top" Width="71" Click="upd_Click"/>
+        <Button Content="Удалить" HorizontalAlignment="Left" Margin="10,405,0,0" VerticalAlignment="Top" Width="71" Click="del_Click"/>
+        <TextBox x:Name="id" HorizontalAlignment="Left" Margin="104,390,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="35" Height="20"/>
+        <Label Content="Издание" HorizontalAlignment="Left" Margin="708,290,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="kateg" HorizontalAlignment="Left" Margin="10,321,0,0" VerticalAlignment="Top" Width="90"/>
+        <TextBox x:Name="nazvknigi" HorizontalAlignment="Left" Margin="110,321,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="80" Height="22"/>
+        <TextBox x:Name="kolvostr" HorizontalAlignment="Left" Margin="224,321,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="50" Height="22"/>
+        <TextBox x:Name="annotsc" HorizontalAlignment="Left" Margin="311,321,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="90" Height="22"/>
+        <TextBox x:Name="tiraj" HorizontalAlignment="Left" Margin="406,321,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="55" Height="22"/>
+        <TextBox x:Name="cenaekz" HorizontalAlignment="Left" Margin="500,321,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="55" Height="22"/>
+        <TextBox x:Name="avtorzn" HorizontalAlignment="Left" Margin="594,321,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="100" Height="22"/>
+        <TextBox x:Name="izdan" HorizontalAlignment="Left" Margin="708,321,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="100" Height="22"/>
+        <Label Content="Автор" HorizontalAlignment="Left" Margin="150,362,0,0" VerticalAlignment="Top"/>
+        <Label Content="Гонорар" HorizontalAlignment="Left" Margin="249,362,0,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="avtor" HorizontalAlignment="Left" Margin="150,388,0,0" VerticalAlignment="Top" Width="90"/>
+        <TextBox x:Name="gonorar" HorizontalAlignment="Left" Margin="249,388,0,0" TextWrapping="Wrap" Text="" VerticalAlignment="Top" Width="50" Height="22"/>
+
+    </Grid>
+</Window>

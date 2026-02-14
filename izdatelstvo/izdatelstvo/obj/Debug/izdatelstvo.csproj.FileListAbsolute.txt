@@ -1,0 +1,143 @@
+D:\!ЯГК\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe.config
+D:\!ЯГК\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe
+D:\!ЯГК\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.pdb
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.AssemblyReference.cache
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.g.cs
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\menu.g.cs
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\App.g.cs
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.cache
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.lref
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.baml
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\menu.baml
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.g.resources
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.Properties.Resources.resources
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.GenerateResource.cache
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.CoreCompileInputs.cache
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.exe
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.pdb
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe.config
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.pdb
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.AssemblyReference.cache
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.g.cs
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\menu.g.cs
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\App.g.cs
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.cache
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.lref
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.baml
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\menu.baml
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.g.resources
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.Properties.Resources.resources
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.GenerateResource.cache
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.CoreCompileInputs.cache
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.exe
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.pdb
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\avtori.g.cs
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\kategori.g.cs
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\knigi.g.cs
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\avtori.baml
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\kategori.baml
+C:\Users\Гость.B301-10\Desktop\izdatelstvo\izdatelstvo\obj\Debug\knigi.baml
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe.config
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.pdb
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.AssemblyReference.cache
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.exe.config
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\avtori.g.cs
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\kategori.g.cs
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\knigi.g.cs
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.g.cs
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\menu.g.cs
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\App.g.cs
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.cache
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.lref
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\avtori.baml
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\kategori.baml
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\knigi.baml
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.baml
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\menu.baml
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.g.resources
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.Properties.Resources.resources
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.GenerateResource.cache
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.CoreCompileInputs.cache
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.exe
+C:\Users\vlados\Desktop\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.pdb
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe.config
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.pdb
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.AssemblyReference.cache
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\avtori.g.cs
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\kategori.g.cs
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\knigi.g.cs
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.g.cs
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\menu.g.cs
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\App.g.cs
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.cache
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.lref
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\avtori.baml
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\kategori.baml
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\knigi.baml
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.baml
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\menu.baml
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.g.resources
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.Properties.Resources.resources
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.GenerateResource.cache
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.CoreCompileInputs.cache
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.exe
+D:\! ИС1-31\осов\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.pdb
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe.config
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.pdb
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.AssemblyReference.cache
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\avtori.g.cs
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\kategori.g.cs
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\knigi.g.cs
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.g.cs
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\menu.g.cs
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\App.g.cs
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.cache
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.lref
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\avtori.baml
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\kategori.baml
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\knigi.baml
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.baml
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\menu.baml
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.g.resources
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.Properties.Resources.resources
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.GenerateResource.cache
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.CoreCompileInputs.cache
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.exe
+C:\Users\vlados\Downloads\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.pdb
+D:\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe.config
+D:\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.exe
+D:\izdatelstvo\izdatelstvo\bin\Debug\izdatelstvo.pdb
+D:\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.AssemblyReference.cache
+D:\izdatelstvo\izdatelstvo\obj\Debug\avtori.g.cs
+D:\izdatelstvo\izdatelstvo\obj\Debug\kategori.g.cs
+D:\izdatelstvo\izdatelstvo\obj\Debug\knigi.g.cs
+D:\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.g.cs
+D:\izdatelstvo\izdatelstvo\obj\Debug\menu.g.cs
+D:\izdatelstvo\izdatelstvo\obj\Debug\otchet.g.cs
+D:\izdatelstvo\izdatelstvo\obj\Debug\App.g.cs
+D:\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.cache
+D:\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo_MarkupCompile.lref
+D:\izdatelstvo\izdatelstvo\obj\Debug\avtori.baml
+D:\izdatelstvo\izdatelstvo\obj\Debug\kategori.baml
+D:\izdatelstvo\izdatelstvo\obj\Debug\knigi.baml
+D:\izdatelstvo\izdatelstvo\obj\Debug\MainWindow.baml
+D:\izdatelstvo\izdatelstvo\obj\Debug\menu.baml
+D:\izdatelstvo\izdatelstvo\obj\Debug\otchet.baml
+D:\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.g.resources
+D:\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.Properties.Resources.resources
+D:\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.GenerateResource.cache
+D:\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.csproj.CoreCompileInputs.cache
+D:\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.exe
+D:\izdatelstvo\izdatelstvo\obj\Debug\izdatelstvo.pdb
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\avtori.g.cs
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\kategori.g.cs
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\knigi.g.cs
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\otchet.g.cs
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\avtori.baml
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\kategori.baml
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\knigi.baml
+D:\!ЯГК\izdatelstvo\izdatelstvo\obj\Debug\otchet.baml
